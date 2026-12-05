@@ -52,7 +52,7 @@ Também trabalhei com ambientes educacionais digitais, especialmente o Moodle, a
 | PowerPoint | Presentations and learning resources |
 | Google Drive | Organization and sharing of materials |
 
-## 🧠 Skills | Competências
+##  Skills | Competências
 
 **Pedagogical Skills**
 - English Language Teaching
