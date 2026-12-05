@@ -75,7 +75,7 @@ Também trabalhei com ambientes educacionais digitais, especialmente o Moodle, a
 - Problem-solving
 - Teamwork
 
-## 📂 Portfolio Projects | Projetos e Produções
+##  Portfolio Projects | Projetos e Produções
 
 This section will include examples of my educational work:
 
@@ -89,7 +89,7 @@ Esta seção reunirá exemplos das minhas produções pedagógicas e materiais e
 
 ---
 
-## 🌱 Professional Interests | Interesses Profissionais
+##  Professional Interests | Interesses Profissionais
 
 - Language Education
 - Educational Technology
